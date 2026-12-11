@@ -1,0 +1,11 @@
+numpy>=2.0
+scipy>=1.12
+sympy>=1.12
+matplotlib>=3.8
+mujoco>=3.1
+gymnasium>=0.29
+stable-baselines3>=2.3
+torch>=2.0
+control>=0.10
+imageio>=2.30
+Pillow>=10.0
